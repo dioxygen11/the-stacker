@@ -1,10 +1,8 @@
-# The Stacker
+# The Stacker for Minecraft 26.1.2
 
-ดูสถานะ, feature, ไฟล์ jar และวิธีพัฒนาต่อที่ [STATUS.md](STATUS.md)
+This branch holds the older code for Minecraft 26.1.2. Features, install steps and all versions are in the [main branch](https://github.com/dioxygen11/the-stacker).
 
-## Setup
-
-For setup instructions, please see the [Fabric Documentation page](https://docs.fabricmc.net/develop/getting-started/creating-a-project#setting-up) related to the IDE that you are using.
+Development notes for this branch are in [STATUS.md](STATUS.md).
 
 ## License
 
