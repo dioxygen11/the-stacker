@@ -69,4 +69,4 @@ mod ฝั่ง server ที่รวมสัตว์ในฟาร์ม�
 
 ## License
 
-[CC0 1.0](LICENSE)
+[MIT](LICENSE)
